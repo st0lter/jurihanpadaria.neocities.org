@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/style.css">
+
+    <!-- GOOGLE FONTS SECTION -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Protest+Revolution&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap" rel="stylesheet">
+
+    <!-- FAVICON SECTION -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../../images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="../../images/favicon/site.webmanifest">
+
+    <!-- ICONS SECTION -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <title>Pyra - Waifu List</title>
+</head>
+<body>
+    <header>
+        <h1>Pyra</h1>
+        <p>Witness our power!</p>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="../../index.html" class="nav-link">Home</a></li>
+                <li><a href="../waifus.html" class="nav-link active">Waifus</a></li>
+                <li><a href="../../credits.html" class="nav-link">Credits</a></li>
+                <li><a href="../../contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="search-wrapper">
+                <input type="text" id="searchBar" placeholder="Search your Waifu, Games or Animes..." oninput="filtrarWaifus()" autocomplete="off">
+                <div id="searchSuggestions" class="search-suggestions" aria-live="polite"></div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="waifu-profile">
+        <div class="waifu-info">
+            <h2>Profile</h2>
+            <p><strong class="fresh-sky">Origin:</strong> Xenoblade Chronicles 2</p>
+            <p><strong class="fresh-sky">Age:</strong> ~500</p>
+            <p><strong class="fresh-sky">Height:</strong> Unknown</p>
+            <p><strong class="fresh-sky">Race:</strong> Blade (Aegis)</p>
+            <p><strong class="fresh-sky">Occupation:</strong> Warrior, Cook</p>
+            <p><strong class="fresh-sky">Personality:</strong> Kind-hearted, mild-mannered, soft-spoken and highly empathetic.</p>
+            <p>She is a patient, affectionate, and nurturing friend who is always determined to protect those she cares about. However, she carries immense guilt over the tragic events of the Aegis War, leading her to deeply doubt her own worth and often consider herself a burden and a danger to others. She is also quite sensitive (becoming flustered or insulted when Rex calls her "heavy") and occasionally exhibits a subtle dark sense of humor.</p>
+            <p><strong class="fresh-sky">Appearance:</strong> Pyra has the appearance of a young woman with red eyes and fiery red hair styled in a neck-length cut. On her chest, she wears an emerald, crucifix-shaped Core Crystal which, after she shares half of her life force to resurrect Rex, is left with a missing area in the shape of an "X". She wears a short black and red armor with gold and green ornamentation, along with red shorts, thigh-high boots, fingerless gloves, a long multicolored drape cape, and a golden tiara. Her back is left uncovered to symbolize her physical vulnerability, and her armor's design contrasts opposingly with Mythra's to convey that they are incomplete without one another.</p>
+            <p><strong class="fresh-sky">Notable Traits:</strong> Exceptional cooking skills, human-like vulnerability, insecurity and dark-sense of humor.</p>
+        </div>
+
+        <div class="waifu-carousel">
+            <button class="carousel-btn" id="prevBtn" type="button" aria-label="Previous image">◀</button>
+            <div class="carousel-content">
+                <img id="profile-carousel-image" src="" alt="">
+                <div class="carousel-description">
+                    <h3 id="profile-carousel-title"></h3>
+                    <p id="profile-carousel-text"></p>
+                </div>
+
+                <div class="carousel-slides" aria-hidden="true">
+                    <div class="carousel-slide" data-game="Xenoblade Chronicles 2" data-text="Pyra with all of her grace.">
+                        <img src="https://i.postimg.cc/Kvsw1ZVJ/Pyra-XC2.png" alt="A picture of Pyra">
+                    </div>
+                </div>
+
+                <div class="carousel-slides" aria-hidden="true">
+                    <div class="carousel-slide" data-game="Xenoblade Chronicles 2" data-text="In-game version">
+                        <img src="https://i.postimg.cc/c452vsjF/Pyra-XC2-alt.png" alt="A picture of Pyra">
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn" id="nextBtn" type="button" aria-label="Next image">▶</button>
+        </div>
+    </section>
+
+    <section class="waifu-story">
+        <h2>Story</h2>
+        <h3>> The Birth of a New Soul</h3>
+        <p><strong><em>- Born of trauma and grief, Pyra is created to seal away the immense power of the Aegis beneath the depths of the ocean -</em></strong></p>
+		<p>In the tragic aftermath of the ancient Aegis War, after witnessing the destruction of Torna and feeling immense grief, Mythra becomes terrified of her own destructive power. Unable to bear the burden of her actions, she seals herself away and constructs a second, gentler personality to take her place: Pyra, subconciously designed to rectify her perceived flaws by being polite, docile, and exceptionally skilled at cooking. Her original Driver, Addam, places Pyra in stasis within an ancient vessel, sinking her beneath the Cloud Sea for nearly 500 years in the hope that humanity would one day be worthy of her power.</p>
+
+        <h3>> The Awakening Beneath the Waves</h3>
+        <p><strong><em>- A pact of life or death resurrects a young salvager and ignites the journey toward paradise -</em></strong></p>
+        <p>After half a millennium of deep slumber, Pyra is discovered sealed inside an ancient ship by a crew of elite salvagers. A young Leftherian boy named Rex is the first to find her and touches her sword, prompting Jin of Torna to brutally murder him. Waking up in a dreamlike grassy field representing Pyra's memories of Elysium, Pyra begs Rex to become her Driver and take her to the true Elysium. In exchange, she shares half of her Core Crystal and life force to resurrect him. From this moment on, they share a life force, meaning they also share physical battle wounds, and if either one dies, the other will suffer the same fate.</p>
+
+        <h3>> Vandham's Sacrifice and the Return of Mythra</h3>
+        <p><strong><em>- Faced with imminent defeat and the loss of a mentor, the seal of the Aegis is broken -</em></strong></p>
+        <p>During their journey toward the World Tree, Pyra's identity as the Aegis draws constant danger. In Fonsa Myma, Malos kidnaps a young girl named Iona and telepathically orders Pyra to confront him alone at the Olethro Ruins. Rex and his party rush to rescue her, but they struggle to fight. In a desperate bid to restore the ether flow, their mercenary mentor Vandham sacrifices his own life. Seeing a grieving and reckless Rex about to be killed by Malos, Pyra is forced to break her internal seal, allowing Mythra to awaken and save Rex's life. From then on, Pyra and Mythra are able to freely switch control of their shared body as needed.</p>
+
+        <h3>> The Threat of Self-Annihilation and the Hollow Shell</h3>
+        <p><strong><em>- A voluntary surrender to save her friends culminates in the theft of her most precious memories -</em></strong></p>
+        <p>In Tantal, the party is ambushed by Jin, who uses his light-speed abilities to instantly defeat them all. Seeing Rex severely injured and held down, Pyra makes a terrifying choice to save her friends: she targets herself with Siren's targeting ray, threatening to completely annihilate her body. She surrenders to Torna in exchange for her companions' lives. Malos and Jin take her to the Cliffs of Morytha, where Malos forcibly invades her mind and steals all her memories to regain his full Aegis strength, leaving her as a lifeless husk. When Rex reaches her, he learns that Pyra and Mythra's original goal in reaching Elysium was simply to ask the Architect to let them die. Rejecting this tragic fate, Rex accepts them completely, which allows Pneuma, their true unified form, to awaken.</p>
+
+        <h3>> The Final Goodbye and Rebirth</h3>
+        <p><strong><em>- The collapse of the World Tree demands the ultimate sacrifice, paving the way for an unexpected miracle -</em></strong></p>
+        <p>After defeating Malos at the top of the World Tree, the massive structure begins to collapse, threatening the entire world of Alrest. Pneuma decides to stay behind in the control room to use the last of Aion's power to destroy the falling tree and ensure the party's escape. She tricks Rex into leaving, transfers her remaining life force to his Core Crystal, and sacrifices herself in the explosion. After her sacrifice and the rebirth of the world, her Core Crystal begins to glow in Rex's hand. Upon resonating with it once more, a miracle occurs: Pyra and Mythra are both successfully reawakened, but now exist in two separate, independent physical bodies.</p>
+
+        <h3>> The Final Goodbye and Rebirth</h3>
+        <p><strong><em>- The collapse of the World Tree demands the ultimate sacrifice, paving the way for an unexpected miracle -</em></strong></p>
+        <p>After defeating Malos at the top of the World Tree, the massive structure begins to collapse, threatening the entire world of Alrest. Pneuma decides to stay behind in the control room to use the last of Aion's power to destroy the falling tree and ensure the party's escape. She tricks Rex into leaving, transfers her remaining life force to his Core Crystal, and sacrifices herself in the explosion. After her sacrifice and the rebirth of the world, her Core Crystal begins to glow in Rex's hand. Upon resonating with it once more, a miracle occurs: Pyra and Mythra are both successfully reawakened, but now exist in two separate, independent physical bodies.</p>
+
+        <h3>> A New Tomorrow and the Legacy of Alrest</h3>
+        <p><strong><em>- A peaceful life blossoms with a new generation while their souls safeguard the future -</em></strong></p>
+        <p>Free from the heavy burdens of her past, Pyra lives a peaceful life in the newly reconstructed world. Sometime later, she and Rex have a daughter named Glimmer, who inherits Pyra's fiery red hair and identical cross-shaped Core Crystal. Years later, when the worlds of Alrest and Bionis intersect and freeze in time to create Aionios, the spirits and wills of Pyra and Mythra reside within the Origin metal shaping Matthew's Ouroboros Knuckles, unleashing Pneuma's power to save the future. After the defeat of Moebius, Pyra is seen smiling happily alongside Rex, Mythra, Nia, Poppi, and their children in a cherished group photograph.</p>
+    </section>
+
+    <section class="waifu-gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-images">
+            <div>
+                <img src="https://i.postimg.cc/R0NGHKrC/Pyra-smile.jpg" alt="Pyra with a soft smile.">
+                <p>Pyra with a soft smile, very cute.</p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/7hyNdR54/Pyra-light.png" alt="Pyra lighting a fire with her fingers.">
+                <p>Come on, Pyra. Light my fire.</p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/kMxsK7Hg/Pyra-first-scene.jpg" alt="Pyra holding her chest.">
+                <p>It ain't nice to see her sad... I wonder what could've happenned...</p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/rwpNBxwF/Pyra-enjoy-the-view.jpg" alt="A better look on Pyra.">
+                <p>A better look on the Aegis!</p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/vBGBKLGN/Pyra-by-xseynao.jpg" alt="A better look on Pyra.">
+                <p>Aye, that's cute! Artwork by <a href="https://x.com/xseynao/status/2061802320376299973" target="_blank" rel="noreferrer noopener">@xseynao</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/DyRzhK2P/Pyra-by-Pi-Mozzarella.jpg" alt="A better look on Pyra.">
+                <p>With style! Artwork by <a href="https://twitter.com/PiMozzarella/status/1663206059756908546" target="_blank" rel="noreferrer noopener">@PiMozzarella</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/FKVF0d03/Pyra-by-moitaartwork.jpg" alt="A better look on Pyra.">
+                <p>The flaming beauty! Artwork by <a href="https://x.com/moitaartwork/status/2073545284991496450" target="_blank" rel="noreferrer noopener">@moitaartwork</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/CMQhCVfM/Pyra-by-kotohatoko510.jpg" alt="A better look on Pyra.">
+                <p>Ay, look at that! She looks like... Miku? Teto? Idk... Artwork by <a href="https://twitter.com/kotohatoko510/status/1516434625077211136" target="_blank" rel="noreferrer noopener">@kotohatoko510</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/bYBy0j2y/Pyra-by-jackarydraws.jpg" alt="Pyra and Mythra artwork">
+                <p>Pyra and Mythra rules! Artwork by <a href="https://twitter.com/JackaryDraws/status/1885143024625143906" target="_blank" rel="noreferrer noopener">@JackaryDraws</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/V6H8Fjvn/Pyra-by-extarbo.jpg" alt="A better look on Pyra.">
+                <p>A lot of jewels to a single jewel! Artwork by <a href="https://twitter.com/extarbo/status/1950390908349751302" target="_blank" rel="noreferrer noopener">@extarbo</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/wvbpkhMV/Pyra-by-extarbo2.jpg" alt="A better look on Pyra.">
+                <p>Have some omurice! Artwork by <a href="https://x.com/extarbo/status/1911977785578447268" target="_blank" rel="noreferrer noopener">@extarbo</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/ZqwtTrrc/Pyra-by-cm-lynarc.jpg" alt="A better look on Pyra.">
+                <p>She's hot! Artwork by <a href="https://twitter.com/CM_Lynarc/status/1974142766679810467" target="_blank" rel="noreferrer noopener">@CM_Lynarc</a></p>
+            </div>
+
+            <div>
+                <img src="https://i.postimg.cc/Dzxk2qqp/Pyra-by-datcravat.jpg" alt="A better look on Pyra.">
+                <p>Sparking! Artwork by <a href="https://twitter.com/datcravat/status/1895277967225561457" target="_blank" rel="noreferrer noopener">@datcravat</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="waifu-games">
+        <h2>Animes / Games</h2>
+        <div class="games-covers">
+            <div>
+                <a href="https://www.nintendo.com/us/store/products/xenoblade-chronicles-2-nintendo-switch-2-edition-switch-2/" target="_blank" rel="noopener noreferrer">
+                <img class="game-cover-img" src="https://i.postimg.cc/7ZD1yLgz/Xenoblades-Chronicles-2.jpg" alt="Xenoblade Chronicles 2" data-steam="#">
+                </a>
+                <p>Xenoblade Chronicles 2</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+	<section class="content-section">
+        <section class="suggestions-section">
+			<p>Add your Waifu here! <a href="../../contact.html">Contact us</a> to submit a character for inclusion in the list.</p>
+		</section>
+		<div class="discord-widget">
+        <div>
+            <h2>Join us on Discord!</h2>
+            <p>Don't be shy! Join our community of retro-gaming today!</p>
+            <p>We sometimes have events and discussions about our favorite games, watch movies, anime and more!</p>
+            <p>Thanks!!!</p>
+        </div>
+        <div>
+            <iframe src="https://discord.com/widget?id=1265509683045859451&theme=dark" width="100%" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+        </div>
+    </div>
+	</section>
+    
+
+    <footer>
+        <h2><em>Be water, my friend!</em></h2>
+        <img src="../../images/neocities.png" alt="Neocities logo">
+    </footer>
+
+    <!-- MODAL PARA IMAGENS EXPANDIDAS -->
+    <div id="imageModal" class="image-modal" aria-hidden="true">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Fechar imagem expandida">
+                <span class="close-icon">✕</span>
+            </button>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-description" id="modalDescription"></div>
+        </div>
+    </div>
+
+    <script src="../../js/script.js"></script>
+</body>
+</html>

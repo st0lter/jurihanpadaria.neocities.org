@@ -67,9 +67,9 @@ header h1 a{
   text-decoration: none;
 }
 
-header div:last-child{
+header div:last-child, header p{
   font-size: clamp(0.8rem, 1vw, 0.95rem);
-  color: #000;
+  color: #320E3B;
   font-weight: bold;
   text-shadow: none;
 }

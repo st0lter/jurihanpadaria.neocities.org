@@ -75,6 +75,12 @@ header div:last-child, header p{
 }
 /* HEADER END */
 
+/* WEBSITE POSTER SECTION */
+img#website-poster{
+	padding-bottom: 24px;
+}
+/* WEBISTE POSTER SECTION END */
+
 
 /* CONTENT SECTION */
 section.content-section{

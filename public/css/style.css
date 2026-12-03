@@ -1709,6 +1709,10 @@ section.waifu-games{
   font-family: 'Kode Mono', Verdana, sans-serif;
 }
 
+section.content-section::before{
+  content: none;
+}
+
 section.content-section:last-child,
 section.waifu-profile:last-child,
 section.waifu-story:last-child,

@@ -1544,7 +1544,7 @@ body > nav.navbar{
   padding: 8px 0;
   background: var(--raspberry);
   border: 0;
-  border-radius: 0 0 var(--shell-radius) var(--shell-radius);
+  /*border-radius: 0 0 var(--shell-radius) var(--shell-radius);*/
   font-family: 'Kode Mono', Verdana, sans-serif;
 }
 

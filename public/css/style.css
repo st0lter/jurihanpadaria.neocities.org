@@ -155,7 +155,7 @@ section.content-section a:hover{
   margin: 0 auto;
 }
 
-section.waifu-profile, section.waifu-story, section.waifu-gallery, section.waifu-games{
+section.waifu-profile, section.waifu-story, section.waifu-gallery, section.waifu-videos, section.waifu-games{
   font-family: 'Kode Mono', Verdana;
   padding: 16px;
   margin: 16px auto;
@@ -299,6 +299,10 @@ div.gallery-images{
   font-size: 12px;
 }
 
+.waifu-videos .gallery-images{
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 div.gallery-images > div{
   display: flex;
   flex-direction: column;
@@ -314,6 +318,13 @@ div.gallery-images img{
   box-shadow: 0 0 8px rgba(0, 204, 204, 0.5);
 }
 
+div.gallery-images iframe{
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 3px solid #00CCCC;
+  box-shadow: 0 0 8px rgba(0, 204, 204, 0.5);
+}
+
 div.gallery-images p{
   margin: 10px 0 0;
   line-height: 1.4;
@@ -323,6 +334,10 @@ div.gallery-images p{
 
 @media (max-width: 640px){
   div.gallery-images{
+    grid-template-columns: 1fr;
+  }
+
+  .waifu-videos .gallery-images{
     grid-template-columns: 1fr;
   }
 
@@ -431,7 +446,7 @@ div.gallery-images p{
   align-items: center;
   padding: 18px 22px;
   gap: 12px 28px;
-  border: 4px solid var(--ink);
+  border: 3px solid var(--ink);
 }
 
 .discord-widget h2{
@@ -501,7 +516,7 @@ div.gallery-images p{
 }
 
 @media (max-width: 1024px){
-  section.content-section, section.waifu-profile, section.waifu-story, section.waifu-gallery, section.waifu-games, .suggestions-section, .contact-container{
+  section.content-section, section.waifu-profile, section.waifu-story, section.waifu-gallery, section.waifu-videos, section.waifu-games, .suggestions-section, .contact-container{
     margin-left: 12px;
     margin-right: 12px;
   }
@@ -1696,6 +1711,7 @@ section.content-section,
 section.waifu-profile,
 section.waifu-story,
 section.waifu-gallery,
+section.waifu-videos,
 section.waifu-games{
   max-width: none;
   margin: 0 auto 30px;
@@ -1717,6 +1733,7 @@ section.content-section:last-child,
 section.waifu-profile:last-child,
 section.waifu-story:last-child,
 section.waifu-gallery:last-child,
+section.waifu-videos:last-child,
 section.waifu-games:last-child,
 .contact-container:last-child{
   margin-bottom: 0;
@@ -1732,6 +1749,7 @@ section.waifu-profile h2,
 .waifu-profile h2,
 .waifu-story h2,
 .waifu-gallery h2,
+.waifu-videos h2,
 .waifu-games h2,
 .waifu-story h3{
   color: var(--ink);
@@ -1748,6 +1766,7 @@ section.content-section h2,
 .waifu-profile h2,
 .waifu-story h2,
 .waifu-gallery h2,
+.waifu-videos h2,
 .waifu-games h2{
   margin: 0 0 18px;
 }
@@ -1757,6 +1776,7 @@ section.content-section li,
 .waifu-profile p,
 .waifu-story p,
 .waifu-gallery p,
+.waifu-videos p,
 .waifu-games p,
 .contact-container p,
 .contact-container li{
@@ -1769,6 +1789,7 @@ section.content-section a,
 .waifu-profile a,
 .waifu-story a,
 .waifu-gallery a,
+.waifu-videos a,
 .waifu-games a,
 a{
   color: var(--link);
@@ -1782,6 +1803,7 @@ section.content-section a:hover,
 .waifu-profile a:hover,
 .waifu-story a:hover,
 .waifu-gallery a:hover,
+.waifu-videos a:hover,
 .waifu-games a:hover,
 a:hover{
   color: var(--raspberry);
@@ -1796,6 +1818,7 @@ section.content-section ul,
 section.waifu-profile,
 section.waifu-story,
 section.waifu-gallery,
+section.waifu-videos,
 section.waifu-games{
   width: min(100% - 32px, 1040px);
   margin: 22px auto;
@@ -1820,6 +1843,7 @@ body > section.content-section > .observation-section{
 .waifu-profile h2,
 .waifu-story h2,
 .waifu-gallery h2,
+.waifu-videos h2,
 .waifu-games h2{
   border-bottom: 2px solid rgba(45, 48, 71, 0.22);
   padding-bottom: 10px;
@@ -1827,6 +1851,7 @@ body > section.content-section > .observation-section{
 
 .carousel-content img,
 div.gallery-images img,
+div.gallery-images iframe,
 .games-covers img{
   background: var(--paper);
   border: 2px solid var(--ink);
@@ -2145,6 +2170,7 @@ footer img{
   section.waifu-profile,
   section.waifu-story,
   section.waifu-gallery,
+  section.waifu-videos,
   section.waifu-games{
     width: calc(100% - 20px);
   }
@@ -2186,6 +2212,17 @@ footer img{
     padding: 0;
   }
 
+  .waifu-page-main > section.content-section{
+    width: calc(100% - 20px);
+    margin: 14px auto;
+  }
+
+  .waifu-page-main .discord-widget{
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
   .contact-container form{
     padding: 14px;
   }
@@ -2193,6 +2230,7 @@ footer img{
   section.waifu-profile,
   section.waifu-story,
   section.waifu-gallery,
+  section.waifu-videos,
   section.waifu-games{
     margin: 14px auto;
     padding: 24px 20px;

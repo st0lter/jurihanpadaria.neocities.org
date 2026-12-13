@@ -503,8 +503,11 @@ div.gallery-images p{
   }
 
   .discord-widget iframe{
-    height: 260px;
-    max-height: 260px;
+    width: 100%;
+    max-width: none;
+    height: 400px;
+    max-height: 400px;
+    justify-self: stretch;
   }
 
   .discord-widget > h2,
@@ -598,7 +601,7 @@ div.gallery-images p{
   }
 
   .discord-widget iframe{
-    height: 260px;
+    height: 400px;
   }
 
   .games-covers{

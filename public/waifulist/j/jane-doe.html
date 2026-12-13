@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/style.css">
+
+    <!-- GOOGLE FONTS SECTION -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Protest+Revolution&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap" rel="stylesheet">
+
+    <!-- FAVICON SECTION -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../../images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="../../images/favicon/site.webmanifest">
+
+    <!-- ICONS SECTION -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <title>Jane Doe - Waifu List</title>
+</head>
+<body>
+    <header>
+        <h1>Jane Doe</h1>
+        <p>Hmm... Which alias should I use this time?</p>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="../../index.html" class="nav-link">Home</a></li>
+                <li><a href="../waifus.html" class="nav-link active">Waifus</a></li>
+                <li><a href="../../credits.html" class="nav-link">Credits</a></li>
+                <li><a href="../../contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="search-wrapper">
+                <input type="text" id="searchBar" placeholder="Search your Waifu, Games or Animes..." oninput="filtrarWaifus()" autocomplete="off">
+                <div id="searchSuggestions" class="search-suggestions" aria-live="polite"></div>
+            </div>
+        </div>
+    </nav>
+    <main class="waifu-page-main">
+
+        <section class="waifu-profile">
+            <div class="waifu-info">
+                <h2>Profile</h2>
+                <p><strong>Origin:</strong> Zenless Zone Zero</p>
+                <p><strong>Age:</strong> Unknown</p>
+                <p><strong>Height:</strong> 170 cm (5'7")</p>
+                <p><strong>Race:</strong> Thiren (Rat)</p>
+                <p><strong>Occupation:</strong> New Eridu Public Security (Consultant), member of the Criminal Investigation Special Response Team</p>
+                <p><strong>Personality:</strong> Likes to troll and tease, highly adaptable and intelligent.</p>
+                <p><strong>Appearance:</strong> Jane Doe is a Rat Thiren with a sleek, stylish look that totally fits her whole mysterious undercover-consultant vibe. Her biggest giveaways? Those unmistakable rat ears and that long, slender tail.</p>
+                <p>As for her outfit, she's got a clever little waist pouch that looks like a makeup bag but is secretly her investigation kit. Her custom footwear packs Porcelume Daggers and hidden bootblades, so when she fights, she moves with the smooth, nimble grace of a figure skater. All in all, she's equal parts charming, playful tease and sharp, slippery agent.</p>
+
+                <p><strong>Notable Traits:</strong> Night Owl, Junk Food lover and Ice-Skating-like Combat Style.</p>
+            </div>
+
+            <div class="waifu-carousel">
+                <button class="carousel-btn" id="prevBtn" type="button" aria-label="Previous image">◀</button>
+                <div class="carousel-content">
+                    <img id="profile-carousel-image" src="" alt="">
+                    <div class="carousel-description">
+                        <h3 id="profile-carousel-title"></h3>
+                        <p id="profile-carousel-text"></p>
+                    </div>
+
+                    <div class="carousel-slides" aria-hidden="true">
+                        <div class="carousel-slide" data-game="Jane Doe" data-text="The woman that steals the heart of the player.">
+                            <img src="https://iili.io/ozpBXn4.png" alt="Jane Doe portrait">
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn" id="nextBtn" type="button" aria-label="Next image">▶</button>
+            </div>
+        </section>
+
+        <section class="waifu-story">
+            <h2>Story</h2>
+            <h3>> "Gazing into the Abyss"</h3>
+            <p>Jane's real name is still a total mystery. She's a criminal behavior specialist who consults for New Eridu Public Security's Criminal Investigation Special Response Team. In a fight, she uses her modified Porcelume Daggers and Bootblades, and her moves draw on the figure skating she used to do.</p>
+            <p>Her take on criminal psychology? Gaze into the abyss and it gazes back. You've got to approach it, step inside and understand it, and the final step is not becoming it.</p>
+            
+            <h3>> The Mountain Lions</h3>
+            <p>Jane's big story plays out in the <strong>Undercover R&B</strong> Special Episode. Public Security was after the <strong>Mountain Lions</strong>, a slippery gang led by Razor that kept vanishing through Hollow fissures. So they sent in their own "rat": Jane.</p>
+            <p>During a raid, she threw a smoke bomb so the gang could get away. Then rookie officer <strong>Seth Lowell</strong> traded places with the civilian hostages, which wasn't part of the plan, and he had no idea Jane was on his side.</p>
+            
+            <h3>> Mind Games & Secret Protection</h3>
+            <p>At the gang's transfer station in Ballet Twins Hollow, Seth tried telling Jane she could still get a fair trial. She basically told him he was way too easy to read.</p>
+            <p>But she was looking out for him. She'd injected him with a muscle relaxant, then had him drink loads of water to help flush it out. She also ran an errand for the gang, picking up <em>The Port Peak</em> at <strong>Random Play</strong>, where she met Wise and Belle.</p>
+            
+            <h3>> A Duel in Hollow Zero</h3>
+            <p>After the hostages' escape attempt, Jane proposed a duel against Seth in the Lion's Den, inside Hollow Zero, to earn a promotion to Razor's bodyguard. Razor wanted her to lose on purpose so he could finish Seth off himself. Instead, Jane teamed up with Seth, and they took Razor down. Then Public Security showed up through a fissure and arrested the gang, and Seth learned Jane had been their consultant all along.</p>
+            
+            <h3>> After the Operation</h3>
+            <p>Jane returned The Port Peak to Random Play and signed up for their top-tier membership. Later, in her Trust Event <strong>"Late Night Lodger"</strong>, a worn-out Jane shows up late at night with a passerby's help, stays over, and feels better by breakfast.</p>
+        </section>
+
+        <section class="waifu-gallery">
+            <h2>Gallery</h2>
+            <div class="gallery-images">
+
+                <div>
+                    <img src="https://iili.io/oxyjJp4.png" alt="Jane Doe with bikini">
+                    <p>Consider it a gift, it's meant to be only for you~. Art by <a href="https://www.pixiv.net/en/artworks/151632908" target="_blank" rel="noreferrer noopener">chequ</a></p>
+                </div>
+                <div>
+                    <img src="https://iili.io/ozHNpa9.jpg" alt="Jane Doe in a very sexy pose.">
+                    <p>Would you spare some time of your day to help her? Art by <a href="https://www.pixiv.net/en/artworks/142484597" target="_blank" rel="noreferrer noopener">yihuwulongchayo</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJWxbR.jpg" alt="Jane Doe with a lipstick mark on her breast.">
+                    <p>She is waiting for you, what are you waiting for? Art by <a href="https://www.pixiv.net/en/artworks/124432884" target="_blank" rel="noreferrer noopener">wo jiunshi kanbudong</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJWPdg.jpg" alt="Jane Doe in CornHub">
+                    <p>She could easily be a star. Don't you agree? Art by <a href="https://bsky.app/profile/did:plc:tok3jv6sfedt7dgynt5oz7bf/post/3n25vdzn2vk2r" target="_blank" rel="noreferrer noopener">spiralnoww1</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJhPDv.jpg" alt="Jane Doe smiling.">
+                    <p>Just a little teasing. Art by <a href="https://www.pixiv.net/en/artworks/151889164" target="_blank" rel="noreferrer noopener">snegovski</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJwFTJ.png" alt="Jane Doe in a provocative pose.">
+                    <p>Do you think you can handle her? Art by <a href="https://www.pixiv.net/en/artworks/138970310" target="_blank" rel="noreferrer noopener">evil-dei</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJOlee.png" alt="Jane Doe with a huge cake.">
+                    <p>Attention to the <em>details</em>. Art by <a href="https://www.pixiv.net/en/artworks/152836721" target="_blank" rel="noreferrer noopener">elegomosu</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJeH2S.png" alt="Jane Doe in a vampire costume.">
+                    <p>Be careful. She wants to suck your... blood! Art by <a href="https://www.pixiv.net/en/artworks/151634997" target="_blank" rel="noreferrer noopener">chequ</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJkhR1.jpg" alt="Jane Doe in a different costume.">
+                    <p>She looks fine in different costumes, I <strong>LOVE</strong> that! Art by <a href="https://x.com/bumaden_2/status/2120117657882296741" target="_blank" rel="noreferrer noopener">@bumaden_2</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJvZTF.png" alt="Jane Doe is thirsty.">
+                    <p>Are you thirsty? Because she definitely is! Art by <a href="https://www.pixiv.net/en/artworks/152202991" target="_blank" rel="noreferrer noopener">Adammaar</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJ8CGf.png" alt="Jane Doe in a cute maid outfit.">
+                    <p>A cute Jane Doe appears. Art by <a href="https://www.pixiv.net/en/artworks/152259551" target="_blank" rel="noreferrer noopener">Papacat</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJ8wMJ.png" alt="Jane Doe looking at the viewer while blushing.">
+                    <p>What's on her mind, I wonder... Art by <a href="https://www.pixiv.net/en/artworks/152296620" target="_blank" rel="noreferrer noopener">Papacat</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJSlxn.jpg" alt="Jane Doe dressing up as the GTA cover girl.">
+                    <p>You didn't think she wouldn't dress up as a GTA girl, did you? Art by <a href="https://x.com/Mashiart851/status/2080787715981713722" target="_blank" rel="noreferrer noopener">@Mashiart851</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJgaGs.png" alt="Jane Doe dressing as Mandy.">
+                    <p>Do you know Mandy? Art by <a href="https://www.pixiv.net/en/artworks/152482231" target="_blank" rel="noreferrer noopener">shiroi ume</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJ6vSf.png" alt="She is definitely plotting something, but I can't say for sure.">
+                    <p>Again, what's on her mind? Art by <a href="https://www.pixiv.net/en/artworks/152560419" target="_blank" rel="noreferrer noopener">mugi</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJPTfn.jpg" alt="Jane Doe making a different kind of interrogation.">
+                    <p>Do you think you would get the dom role in the relationship? Art by <a href="https://x.com/sharksurimi/status/2127398688762778055" target="_blank" rel="noreferrer noopener">@sharksurimi</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJPS0g.jpg" alt="In the office, a Jane Doe appears.">
+                    <p>What if she worked at the office... with YOU? Art by <a href="https://x.com/zeazul_/status/2125771971958813041" target="_blank" rel="noreferrer noopener">@zeazul_</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/ozJiWBt.png" alt="Enjoying the summer.">
+                    <p>Are you enjoying your summer? Art by <a href="https://www.pixiv.net/en/artworks/151634749" target="_blank" rel="noreferrer noopener">chequ</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/oIdCcFf.png" alt="Jane Doe with a Yoruichi-like cat pose.">
+                    <p>Focus. Art by <a href="https://www.zerochan.net/4280700" target="_blank" rel="noreferrer noopener">Yuelli</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/oIdI1hN.jpg" alt="An outstanding body she has, like a Venusian muse.">
+                    <p>Is there a good description I can give to her? I mean, holy moly! Art by <a href="https://www.zerochan.net/4281435" target="_blank" rel="noreferrer noopener">drogod</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/oIdIEQI.png" alt="Even though she looks innocent...">
+                    <p>My mind is telling me 'No', but my body... My body is telling me 'YES'! Art by <a href="https://www.pixiv.net/en/artworks/122159691" target="_blank" rel="noreferrer noopener">HoodK</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/oIdIVEX.png" alt="Jane Doe in a magazine with the title 'Janed'">
+                    <p>Get Janed! Art by <a href="https://www.pixiv.net/en/artworks/122061223" target="_blank" rel="noreferrer noopener">moddedjoker</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/oIdIh2s.png" alt="Jane Doe in the bed with a blue bra.">
+                    <p>Red or blue? Art by <a href="https://www.pixiv.net/en/artworks/122198486" target="_blank" rel="noreferrer noopener">Qiandai</a></p>
+                </div>
+
+                <div>
+                    <img src="https://iili.io/oIdIjYG.png" alt="She poses with a smug face while her voluptuous body is on display.">
+                    <p>The smug face! Art by <a href="https://www.pixiv.net/en/artworks/122052353" target="_blank" rel="noreferrer noopener">KaNova</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="waifu-videos">
+            <h2>Videos</h2>
+            <div class="gallery-images">
+                <div>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/5WCl2mtL4eE?si=pvZODdahnnak_DOD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+
+                <div>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/RmX29U4V8Gk?si=tjMZ0KbiXR0CaEyA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+				<div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/wwKD0yZQC3g?si=6QHynVt1sCwasqaM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</div>
+
+                <div>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/K8GwFd3rSSU?si=UYNryYnZ8IwTeQZo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+
+
+				<div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/zV-fhHi62jc?si=LFAzSHNQGVFg12di" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</div>
+	
+                <div>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/LYeT0Kx0D84?si=QQdi7zb1zxeOOdQb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="waifu-games">
+            <h2>Games</h2>
+            <div class="games-covers">
+                <div>
+                    <a href="https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/" target="_blank" rel="noopener noreferrer">
+                    <img class="game-cover-img" src="https://i.postimg.cc/8cXB693c/zenless-zone-zero.png" alt="Stellar Blade game cover" data-steam="#">
+                    </a>
+                    <p>Zenless Zone Zero</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="discord-widget">
+                <div>
+                    <h2>Join us on Discord!</h2>
+                    <p>Don't be shy! Join our community of retro-gaming today!</p>
+                    <p>We sometimes have events and discussions about our favorite games, watch movies, anime and more!</p>
+                    <p>Thanks!!!</p>
+                </div>
+                <div>
+                    <iframe src="https://discord.com/widget?id=1265509683045859451&theme=dark" width="100%" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h2><em>Be water, my friend!</em></h2>
+        <img src="../../images/neocities.png" alt="Neocities logo">
+    </footer>
+
+    <!-- MODAL PARA IMAGENS EXPANDIDAS -->
+    <div id="imageModal" class="image-modal" aria-hidden="true">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Fechar imagem expandida">
+                <span class="close-icon">✕</span>
+            </button>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-description" id="modalDescription"></div>
+        </div>
+    </div>
+
+    <script src="../../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/style.css">
+
+    <!-- GOOGLE FONTS SECTION -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Protest+Revolution&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap" rel="stylesheet">
+
+    <!-- FAVICON SECTION -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../../images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="../../images/favicon/site.webmanifest">
+
+    <!-- ICONS SECTION -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <title>Tsukishiro Yanagi - Waifu List</title>
+</head>
+<body>
+    <header>
+        <h1>Tsukishiro Yanagi</h1>
+        <p>Hello, I'm Tsukishiro Yanagi, Deputy Chief of Section 6.</p>
+    </header>
+
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="../../index.html" class="nav-link">Home</a></li>
+                <li><a href="../waifus.html" class="nav-link active">Waifus</a></li>
+                <li><a href="../../credits.html" class="nav-link">Credits</a></li>
+                <li><a href="../../contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="search-wrapper">
+                <input type="text" id="searchBar" placeholder="Search your Waifu, Games or Animes..." oninput="filtrarWaifus()" autocomplete="off">
+                <div id="searchSuggestions" class="search-suggestions" aria-live="polite"></div>
+            </div>
+        </div>
+    </nav>
+    <main class="waifu-page-main">
+
+        <section class="waifu-profile">
+            <div class="waifu-info">
+                <h2>Profile</h2>
+                <p><strong>Origin:</strong> Zenless Zone Zero</p>
+                <p><strong>Age:</strong> Unknown</p>
+                <p><strong>Birthday:</strong> September 21</p>
+                <p><strong>Height:</strong> 173cm (5'8)</p>
+                <p><strong>Race:</strong> Human</p>
+                <p><strong>Occupation:</strong> Deputy Chief of Hollow Special Operations Section 6</p>
+                <p><strong>Personality:</strong> Yanagi is the calm, reliable anchor of her squad. Section 6 is packed with quirky geniuses and oddballs, so she's mostly seen as the one "normal" person keeping everyone together and operations running smoothly. She has a caring, motherly side too, especially toward Soukaku. As Soukaku's official guardian, Yanagi looks after her daily meals, her schooling and her overall well-being.</p>
+                <p>She's also a total workaholic: serious, organized and fully dedicated to her job. She's constantly doing overtime, buried in paperwork and reminding everyone how important good time management is. Behind that neat office demeanor, though, she has some funny little quirks. She's really into red bean buns because they're tidy and easy to eat on her commute, she loves recommending bizarre experimental movies, and every now and then she drops a dry, awkward joke that leaves people confused.</p>
+                <p><strong>Appearance:</strong> Yanagi has bright pink hair and pink eyes to match. She wears glasses, and while she talks she often brushes her hair back or adjusts them. She also has a black earpiece tucked into her right ear. Her look mixes a clean, professional office style with combat gear.</p>
+				<p>She wears a white shirt with a black bowtie, gloves and a belt. On her right shoulder sits a distinctive green armor piece shaped like a Yokai. A skirt with shorts underneath, which is super handy for battle, plus black heels.</p>
+                <p>She also has a curvy figure.</p>
+                <p><strong>Notable Traits:</strong> Mixed Human and Oni lineage, Dual-Stance Combat, Backbone of Section 6, Clumsy and Charming.</p>
+            </div>
+
+            <div class="waifu-carousel">
+                <button class="carousel-btn" id="prevBtn" type="button" aria-label="Previous image">◀</button>
+                <div class="carousel-content">
+                    <div class="carousel-image-frame">
+                        <img id="profile-carousel-image" src="" alt="">
+                    </div>
+                    <div class="carousel-description">
+                        <h3 id="profile-carousel-title"></h3>
+                        <p id="profile-carousel-text"></p>
+                    </div>
+
+                    <div class="carousel-slides" aria-hidden="true">
+                        <div class="carousel-slide" data-game="Tsukishiro Yanagi" data-text="A portrait of Tsukishiro Yanagi">
+                            <img src="https://i.postimg.cc/LXgppDw7/Agent-Tsukishiro-Yanagi-Portrait.png" alt="Tsukishiro Yanagi portrait">
+                        </div>
+                        
+                        <div class="carousel-slide" data-game="Tsukishiro Yanagi" data-text="Time to clean up the mess.">
+                            <img src="https://i.postimg.cc/NM2ccDS8/Agent-Tsukishiro-Yanagi-In-Game.png" alt="Yanagi in-game">
+                        </div>
+                        
+                        <div class="carousel-slide" data-game="Tsukishiro Yanagi" data-text="Taking a little breath from the office.">
+                            <img src="https://i.postimg.cc/85fSS49X/Agent-Tsukishiro-Yanagi-In-Game-City.png" alt="Yanagi at the city">
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn" id="nextBtn" type="button" aria-label="Next image">▶</button>
+            </div>
+        </section>
+
+        <section class="waifu-story">
+            <h2>Story</h2>
+            <h3>> The Military Service</h3>
+            <p>Yanagi started out as a soldier and administrative officer in the New Eridu Defense Force's Obsidian Division. When the Oni rebellion broke out, she reluctantly took on a mission to assassinate the rebel leader. On her way to the leader's hideout, she met a young Oni named Soukaku and saved her from an oncoming missile strike, giving her some rations that Soukaku wanted to share. The rescue got Yanagi captured by the Oni rebels and held as a hostage.</p>
+            <h3>> Rebellion</h3>
+            <p>Yanagi was brought before the Oni Chief, the one Soukaku called "Sis". She was the daughter of the leader who started the rebellion and took over after he died during the war. While held captive, Yanagi found out that the Chief was mortally wounded. She pointed out that whoever started the war, the Chief's father, was already dead, so the Chief was left carrying the responsibility for it.</p>
+            <p>To end the rebellion and save the Oni from a massacre, Yanagi and the Chief struck a deal. Yanagi promised to protect and care for the Oni people, and she honorably killed the Chief, whose blood was then infused into Yanagi's body.</p>
+            <p>The blood gave her enhanced strength and special powers, but it came with a cost: it damaged her optic nerves, leaving her severely nearsighted and prone to occasional temporary blindness. She also took on the duty of watching over the Oni and became Soukaku's legal guardian.</p>
+            <p><em>Note: Some sources tell this part differently. One says the Chief ended her own life and injected her blood into Yanagi herself. In that version, Yanagi returned to her unit with the Chief's naginata and was commended for killing an Oni bandit leader who had colluded with the rebels, and she then asked to oversee the Oni seeking legal citizenship in New Eridu.</em></p>
+            
+            <h3>> The Argos Hollow Crisis</h3>
+            <p>Yanagi was there for the Argos Hollow incident, alongside Hoshimi Miyabi and Asaba Harumasa. A TOPS consultant suggested detonating Shiyu Pillar No. 7 (also translated as Sacrifice Tower 7) to wipe out the Hollow, which would have killed the 208 people trapped inside. Yanagi calculated the potential casualties and said she'd carry out the detonation if Miyabi failed to defeat Lerna within three minutes. Miyabi turned the plan down and dove into the Hollow alone to take on Lerna, a massive Ethereal, and destroyed all of its cores in under three minutes.</p>
+            <p>That victory earned Miyabi the title of Void Hunter and led to the creation of Hollow Special Operations Section 6. She then transferred Yanagi and Harumasa into the newly formed section to expose the roots of corruption within New Eridu, away from TOPS' interference.</p>
+            <p><em>Note: Some sources give a five-minute deadline instead of three, and say Soukaku joined Section 6 at that moment alongside Yanagi.</em></p>
+        	
+        	<h3>> Present Day, Present Time</h3>
+        	<p>Yanagi is now Section 6's Deputy Chief and Intelligence Officer, in charge of personnel management, mission management and feedback, intel gathering and on-site support. Since Miyabi is the chief but leaves most of the work to her, she often ends up finishing the rest of the team's tasks too. On top of that, she looks after Soukaku's day-to-day life and takes responsibility for her behavior.</p>
+        </section>
+        
+        <section class="waifu-story">
+            <h2>Gameplay</h2>
+            <h3>> Dual-Stance Mechanics</h3>
+            <p>Yanagi flips between two moon-themed stances: Jougen (the first quarter moon) and Kagen (the last quarter moon).<strong><a href="#1">[1]</a></strong> You can swap stances mid-fight by using her Special Attack (Ruten), EX Special Attack (Gekka Ruten), Defensive Assist or Ultimate.</p>
+            
+            <h3>> Stance Buffs & Stance Retention</h3>
+            <p>Each stance gives her its own passive buff while it's active:</p>
+            <ul>
+				<li><strong>Jougen Stance:</strong> Boosts her Electric DMG by 10% and raises her Anti-Interrupt level during Basic Attacks.<strong><a href="#2">[2]</a></strong></li>
+				<li><strong>Kagen Stance:</strong> Boosts her PEN Ratio by 10%<strong><a href="#3">[3]</a></strong> and raises her Interrupt level during Basic Attacks.<strong><a href="#2">[2]</a></strong></li>
+				<li><strong>Stance Retention:</strong> When she switches stances, she holds on to the previous stance's buff for 8 seconds, so both buffs can be active at once for maximum damage.</li>
+            </ul>
+            <h3>> Combo Skipping & Stance Flow</h3>
+            <p>Switching stances speeds up her combos and keeps the pressure on:</p>
+            <ul>
+				<li><strong>Swift Ruten:</strong> Use her Special Attack right after the 3rd, 4th or 5th hit of a Basic Attack and you get Swift Ruten.<strong><a href="#4">[4]</a></strong> It parries enemy strikes, quickly switches her stance, and lets you jump straight into the 3rd hit of the new stance's Basic Attack.</li>
+				<li><strong>Shinrabanshou State:</strong> Hold her EX Special Attack to switch stances and enter the Shinrabanshou state for 15 seconds.<strong><a href="#5">[5]</a></strong> While it's on, her skill follow-ups automatically start from the 3rd hit of her Basic Attack combo.</li>
+            </ul>
+            <h3>> Polarity Disorder Synergy</h3>
+            <p>All that stance-switching sets up her signature burst mechanic, Polarity Disorder.<strong><a href="#6">[6]</a></strong> When her EX Special Attack or Ultimate hits an enemy that's already suffering from an Attribute Anomaly,<strong><a href="#7">[7]</a></strong> it triggers Polarity Disorder. That deals an instant burst of damage equal to 15% of the original Disorder effect<strong><a href="#8">[8]</a></strong> plus extra scaling from her Anomaly Proficiency,<strong><a href="#9">[9]</a></strong> and it doesn't clear the enemy's existing Anomaly.</p>
+            
+            <h3>Notes</h3>
+            <ol>
+				<li id="1"><strong>Jougen and Kagen:</strong> Jougen and Kagen are the Japanese terms for the first and last quarter moon. Several things about Yanagi are moon-related, including the names of her skills.</li>
+				<br>
+				<li id="2"><strong>Interrupt and Anti-Interrupt Level:</strong> These two stats control stagger during a fight.
+				<ul>
+					<li><strong>Interrupt Level</strong> is how well an attack can disrupt, flinch or stagger the enemies it hits. In Kagen, Yanagi's Interrupt Level goes up during her Basic Attacks, which makes her strikes much better at stopping enemies in their tracks.</li>
+					<li><strong>Anti-Interrupt Level</strong> is how well a character resists getting flinched, interrupted or knocked back when enemies hit them. In Jougen, Yanagi's Anti-Interrupt Level goes up during her Basic Attacks, so she can finish her slashes without enemy hits cutting her off. Her Special Attack (Ruten) also boosts it while it's being executed.</li>
+				</ul>
+				</li>
+				<br>
+				<li id="3"><strong>PEN Ratio:</strong> A stat that makes attacks ignore a percentage of the enemy's DEF.</li>
+				<br>
+				<li id="4"><strong>Swift Ruten:</strong> Her Special Attack is a forward slash that deals Electric DMG and switches her stance. Used after the 3rd, 4th or 5th Basic Attack hit, it turns into the faster, buffed Swift Ruten. The in-game skill text says she <em>blocks</em> enemy attacks while it's active.</li>
+				<br>
+				<li id="5"><strong>Shinrabanshou:</strong> You need enough Energy to use it. She charges up a quick forward thrust followed by a downward attack, and she switches stances and enters the Shinrabanshou state as the thrust goes off.</li>
+				<br>
+				<li id="6"><strong>Polarity Disorder:</strong> Yanagi's own take on Disorder. Unlike a regular Disorder, it leaves the enemy's original Anomaly in place instead of replacing it.</li>
+				<br>
+				<li id="7"><strong>Attribute Anomaly:</strong> When Agents deal Attribute DMG, they build up Anomaly Buildup on the enemy. Once it fills up, the enemy gets an Attribute Anomaly debuff of that Attribute.</li>
+				<br>
+				<li id="8"><strong>Disorder:</strong> If you apply a different Attribute Anomaly to an enemy that already has one, the new one overrides the old one and triggers Disorder, which deals extra DMG and builds Daze based on the original Anomaly.</li>
+				<br>
+				<li id="9"><strong>Anomaly Proficiency:</strong> A stat that boosts the damage of Attribute Anomalies. Each point is worth 1% Attribute Anomaly DMG.</li>
+            </ol>
+        </section>
+
+        <section class="waifu-gallery">
+            <h2>Gallery</h2>
+            <div class="gallery-images">
+                <div>
+                    <img src="https://i.postimg.cc/rsS2dm8d/01-tsukishiro-yanagi-zenless-zone-zero-drawn-by-t8ytotyfz244887.jpg" alt="Yanagi unsheating her sword">
+                    <p>Electro-boogie! Art by <a href="https://x.com/bngk622/status/2128480814669369734" target="_blank" rel="noreferrer noopener">@bngk622</a>.</p>
+                </div>
+
+                <div>
+                    <img src="https://i.postimg.cc/x8KVkC0N/hoshimi-miyabi-and-tsukishiro-yanagi-zenless-zone-zero-and-1-more-drawn-by-yoruta-yossy-puyo-holo.jpg" alt="Yanagi eating at the restaurant with Miyabi">
+                    <p>At the restaurant with <a href="../h/hoshimi-miyabi.html" target="_blank" rel="noreferrer noopener">Miyabi</a>, and the food looks delicious! Art by <a href="https://x.com/Yoruta0419/status/2066792896033178093" target="_blank" rel="noreferrer noopener">@Yoruta0419</a>.</p>
+                </div>
+
+                <div>
+                    <img src="https://i.postimg.cc/T1rvywRK/hoshimi-miyabi-and-tsukishiro-yanagi-zenless-zone-zero-drawn-by-cheshirrr.jpg" alt="Miyabi getting naugshowing her bra to the vieweragi">
+                    <p><a href="">Miyabi</a> getting naughty around Yanagi. Art by <a href="https://x.com/cheshirrrrrko/status/2130807667107254394" target="_blank" rel="noreferrer noopener">@cheshirrrrrko</a>.</p>
+                </div>
+
+                <div>
+                    <img src="https://i.postimg.cc/j2zYW5sQ/hoshimi-miyabi-and-tsukishiro-yanagi-zenless-zone-zero-drawn-by-swzw.jpg" alt="Yanagi showing her bra to the viewer">
+                    <p>"Meet me at the office", she said. Art by <a href="https://www.pixiv.net/en/artworks/149750149" target="_blank" rel="noreferrer noopener">swzw</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/J7JLYTbD/hoshimi-miyabi-tsukishiro-yanagi-asaba-harumasa-and-soukaku-zenless-zone-zero.jpg" alt="Official artwork of Zenless Zone Zero celebrating their 100k followers consisting of Yanagi, Miyabi, Harumasa and Soukaku in a restaurant">
+                    <p>Tacos, Fries and Beef. You don't need more than these! Art by <a href="https://x.com/ZZZ_ES/status/2082164183634723198" target="_blank" rel="noreferrer noopener">the official Zenless Zone Zero account</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/qBnTDm8C/hoshimi-miyabi-tsukishiro-yanagi-asaba-harumasa-and-soukaku-zenless-zone-zero-and-1-more-drawn-by-ta.jpg" alt="The Section 6 Team in a restaurant">
+                    <p>Do not underestimate Yanagi or <a href="../h/hoshimi-miyabi.html">Miyabi</a> when it comes to food. Art by <a href="https://x.com/akindosushiroco/status/2067744168516968776" target="_blank" rel="noreferrer noopener">@akindosushiroco</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/y69HpfFV/hoshimi-miyabi-tsukishiro-yanagi-asaba-harumasa-and-soukaku-zenless-zone-zero-drawn-by-chameleonv3.jpg" alt="A lot of work to do, poor Yanagi-chan.">
+                    <p>She's got so much to do, she will definitely NEED your help. Art by <a href="https://x.com/chameleonv3/status/2071917156233814490" target="_blank" rel="noreferrer noopener">@chameleonv3</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/G3YCgMkB/hoshimi-miyabi-tsukishiro-yanagi-asaba-harumasa-soukaku-and-tailless-zenless-zone-zero-drawn-by-fox.jpg" alt="Yanagi scolding her team for not showing up to the meeting.">
+                    <p>I think having her as your boss wouldn't be so bad, what do you think? Art by <a href="https://www.pixiv.net/en/artworks/147675767" target="_blank" rel="noreferrer noopener">fox bun</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/X7k04p1b/hoshimi-miyabi-tsukishiro-yanagi-soukaku-and-tailless-zenless-zone-zero-drawn-by-kaosottehkob.jpg" alt="Yanagi walking on the beach with Miyabi and Soukaku">
+                    <p>A well deserved fun time at the beach. Art by <a href="https://x.com/Kaos_ottehkob/status/2071609637632434677">@Kaos_ottehkob</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/TY6Xzr9s/tsukishiro-yanagi-alexandrina-sebastiane-drusilla-and-anastella-zenless-zone-zero-drawn-by-chameleon.jpg" alt="Yanagi as a maid">
+                    <p>Welcome back, Master! Art by <a href="https://x.com/chameleonv3/status/2078833757654835423" target="_blank" rel="noreferrer noopener">@chameleonv3</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/8zkg5Nxh/tsukishiro-yanagi-and-cover-bikini-girl-zenless-zone-zero-and-2-more-drawn-by-cerbieduckie.png" alt="Yanagi as the GTA VI Cover Girl">
+                    <p>Spending some time in Vice City! Art by <a href="https://x.com/CerbieDuckie/status/2073246795132490157" target="_blank" rel="noreferrer noopener">@CerbieDuckie</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/BQ0GrxgT/tsukishiro-yanagi-zenless-zone-zero-drawn-by-aozora-1051.jpg" alt="Yanagi almost showing her boobs">
+                    <p>Is it just me or things are getting hot?. Art by <a href="https://www.pixiv.net/en/artworks/146296248" target="_blank" rel="noreferrer noopener">aozora 1051</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/SNfpkJTB/tsukishiro-yanagi-zenless-zone-zero-drawn-by-argent-moon.jpg" alt="Yanagi displaying her technique and her beauty">
+                    <p>Elegant, sharp and electrifying. Art made by <a href="https://x.com/minuranakatawa/status/2116049016752398692" target="_blank" rel="noreferrer noopener">@minuranakatawa</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/65fNtybs/tsukishiro-yanagi-zenless-zone-zero-drawn-by-bekus.jpg" alt="Yanagi in the bed with only a bra and panties">
+                    <p>The night before the day off. Shouldn't be more pleasant than knowing you don't have to work tomorrow, don't you think? Art by <a href="https://www.patreon.com/BeKus_25/posts/yanagi-in-bed-177503308" target="_blank" rel="noreferrer noopener">BeKus_25</a></p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/kgMP4qLq/tsukishiro-yanagi-zenless-zone-zero-drawn-by-blacksheepdraws.jpg" alt="Yanagi in a sexy Christmas outfit">
+                    <p>Late for Christmas! Art by <a href="https://x.com/blacksheepdraws/status/2131043761627222371" target="_blank" rel="noreferrer noopener">@blacksheepdraws</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/WbwPThY3/tsukishiro-yanagi-zenless-zone-zero-drawn-by-diana-naitari.jpg" alt="Yanagi wearing nothing but a towel that covers only her front">
+                    <p>I don't have any idea what description I could put here, but I suppose the image speaks for itself, right? Absolutely hot! Art by <a href="https://x.com/DNaitari/status/2125690306255544590" target="_blank" rel="noreferrer noopener">@DNaitari</a>.</p>
+                </div>
+               
+                <div>
+                    <img src="https://i.postimg.cc/Gm3n2d6D/tsukishiro-yanagi-zenless-zone-zero-drawn-by-dracksart.png" alt="Yanagi slowly unbuttoning her t-shirt">
+                    <p>It reminds me of that song - <em>Soft and Wet</em>. Art by <a href="https://www.pixiv.net/en/artworks/152779139" target="_blank" rel="noreferrer noopener">dracksarts</a></p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/VksP6m2N/tsukishiro-yanagi-zenless-zone-zero-drawn-by-elegomosu.png" alt="Huge badonkers of Yanagi">
+                    <p>I have no description for this one either, so just appreciate this awesome art. Art by <a href="https://www.pixiv.net/en/artworks/149814022" target="_blank" rel="noreferrer noopener">elegomosu</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/QdNZthvT/tsukishiro-yanagi-zenless-zone-zero-drawn-by-fujitaka-na.jpg" alt="Cute art of Yanagi">
+                    <p>It's so cute when she acts a little shy! Art by <a href="https://www.pixiv.net/en/artworks/135787208" target="_blank" rel="noreferrer noopener">fujitaka na</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/x1jVCnBH/tsukishiro-yanagi-zenless-zone-zero-drawn-by-panosarts.jpg" alt="Yanagi in a gorgeous kimono resembling a warrior">
+                    <p>An elegant warrior passing through the gallery! Art by <a href="https://x.com/panosarts_/status/1858921556891889946" target="_blank" rel="noreferrer noopener">@panosarts_</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/zGDYB84S/tsukishiro-yanagi-zenless-zone-zero-drawn-by-puppnett.jpg" alt="Yanagi polishing her nails while sitting on a chair">
+                    <p>Pink suits her well. Art by <a href="https://www.pixiv.net/artworks/128475309">puppnett</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/0ytRKhqm/tsukishiro-yanagi-zenless-zone-zero-drawn-by-raywallin.jpg" alt="Yanagi with a slightly sexual pose ">
+                    <p>May I suppose that something has gotten your eyes? Art by <a href="https://www.pixiv.net/en/artworks/152072775">raywallin</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/vZPFxCd3/tsukishiro-yanagi-zenless-zone-zero-drawn-by-rikuroute2025.jpg" alt="A stylish portrait of Yanagi">
+                    <p>Pretty, isn't she? Art by <a href="https://www.pixiv.net/en/artworks/147831641" target="_blank" rel="noreferrer noopener">rikuroute2025</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/Dz8Vr5vb/tsukishiro-yanagi-zenless-zone-zero-drawn-by-roro-chshpp.png" alt="Yanagi with food in her mouth">
+                    <p>Oops. You caught her eating! Art by <a href="https://www.pixiv.net/en/artworks/152581981" target="_blank" rel="noreferrer noopener">roro chshpp</a>.</p>
+                </div>
+                
+                
+                <div>
+                    <img src="https://i.postimg.cc/t4rQn8Hk/tsukishiro-yanagi-zenless-zone-zero-drawn-by-tmskdot.png" alt="Yanagi with pink bra in the bed">
+                    <p>She scheduled a private meeting with you. Do you have any idea what she wants to talk about? <em>Definitely, it is not about work.</em> Art by <a href="https://www.pixiv.net/en/artworks/140210836" target="_blank" rel="noreferrer noopener">tmskdot</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/wjW8Rndw/tsukishiro-yanagi-zenless-zone-zero-drawn-by-wo-jiushi-kanbudong.jpg" alt="Yanagi giving her glasses for the viewer to see her while having her t-shirt partially unbuttoned">
+                    <p>POV: Don't say anything, just go with the flow. If you ever have this luck, anon, don't mess up and make her happy. Her happiness is priority! Art by <a href="https://www.pixiv.net/artworks/137547411" target="_blank" rel="noreferrer noopener">wo jiushi kanbudong</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/cLDytPNp/tsukishiro-yanagi-zenless-zone-zero-drawn-by-yu-pian.jpg" alt="Yanagi leaning towards the viewer with her bra showing off a bit of her breasts.">
+                    <p>Did you know that I love women with office clothes? Art by <a href="https://danbooru.donmai.us/posts/11743312" target="_blank" rel="noreferrer noopener">yu pian</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/BvXWTNSq/tsukishiro-yanagi-zenless-zone-zero-drawn-by-yukii91218.png" alt="Yanagi waking up in her bed while the viewer sings happy birthday to her">
+                    <p>This is the best way to wake up your wife. Give her a surprise celebration! Art by <a href="yukii91218" target="_blank" rel="noreferrer noopener">yukii91218</a>.</p>
+                </div>
+                
+                <div>
+                    <img src="https://i.postimg.cc/y8f432zw/tsukishiro-yanagi-zenless-zone-zero-drawn-by-zunda-kaku.jpg" alt="Fanart of Yanagi smiling to the viewer">
+                    <p>A Gazillion dollar smile. Art by <a href="https://x.com/Zunda_kaku/status/2101686400248905765" target="_blank" rel="noreferrer noopener">@Zunda_kaku</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="waifu-videos">
+            <h2>Videos</h2>
+            <div class="gallery-images">
+                <div>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/UcjFp9_0flo?si=5e8PjveJqq2uH_Wk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+                <div>
+                	<iframe width="560" height="315" src="https://www.youtube.com/embed/TZvfPRf1-i4?si=hxXAn-NXwAPljjXv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+                <div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/_-E2gjaiMhI?si=boxG72iQvALV-sqS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+                <div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/Ojei23QBkh4?si=xmrMmE3mjYCVx77m" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+                <div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/9N_o6OwOyd0?si=S4pQgp5vVRjsr2qj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+                <div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/QJOuHmWr5ks?si=LgCjebnjQjRz1Ho6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+                <div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/inzzYCN8eBk?si=16R7c3C2CTuiKKnS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                
+                <div>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/svCHfdG9GSc?si=BmKIGhxy4RZbJo-S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="waifu-games">
+            <h2>Games</h2>
+            <div class="games-covers">
+                <div>
+                    <a href="https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/?curator_clanid=45066561" target="_blank" rel="noopener noreferrer">
+                    <img class="game-cover-img" src="https://i.postimg.cc/8cXB693c/zenless-zone-zero.png" alt="Zenless Zone Zero game cover" data-steam="#">
+                    </a>
+                    <p>Zenless Zone Zero</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="discord-widget">
+                <div>
+                    <h2>Join us on Discord!</h2>
+                    <p>Don't be shy! Join our community of retro-gaming today!</p>
+                    <p>We sometimes have events and discussions about our favorite games, watch movies, anime and more!</p>
+                    <p>Thanks!!!</p>
+                </div>
+                <div>
+                    <iframe src="https://discord.com/widget?id=1265509683045859451&theme=dark" width="100%" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h2><em>Be water, my friend!</em></h2>
+        <img src="../../images/neocities.png" alt="Neocities logo">
+    </footer>
+
+    <!-- MODAL PARA IMAGENS EXPANDIDAS -->
+    <div id="imageModal" class="image-modal" aria-hidden="true">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Fechar imagem expandida">
+                <span class="close-icon">✕</span>
+            </button>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-description" id="modalDescription"></div>
+        </div>
+    </div>
+
+    <script src="../../js/script.js"></script>
+</body>
+</html>

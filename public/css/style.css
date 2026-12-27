@@ -1870,6 +1870,10 @@ body > section.content-section > .observation-section{
   padding-bottom: 10px;
 }
 
+.waifu-story li[id]{
+  scroll-margin-top: 160px;
+}
+
 .carousel-content > img,
 .carousel-image-frame,
 div.gallery-images img,
